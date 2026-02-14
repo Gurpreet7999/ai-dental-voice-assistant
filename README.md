@@ -73,7 +73,7 @@ This AI-powered Dental Voice Assistant:
 
 ## 🎥 Live Demo
 
-🔗 [Visit Landing Page](YOUR_LINK_HERE)
+🔗 https://Happyautomate.replit.app
 
 ---
 
@@ -86,12 +86,6 @@ This project demonstrates:
 - Business automation logic
 - SaaS product thinking
 - Workflow orchestration expertise
-
----
-
-## 📸 Demo Preview
-
-(Add screenshots below)
 
 ---
 
